@@ -1,0 +1,96 @@
+.progress-page{max-width:1120px;padding-top:34px;padding-bottom:24px;color:#294a55}
+.progress-loading{padding:42px 25px;color:#6b817e;font:500 14px Georgia,serif}
+.progress-title-row{display:flex;align-items:center;justify-content:space-between;margin:9px 0 0}
+.progress-title-row h1{margin:0;color:#18394c;font:500 46px/1.05 Georgia,'Times New Roman',serif;letter-spacing:-1.6px}
+.progress-title-row .lead{margin:8px 0 0;color:#86918d;font:12px/1.5 Georgia,serif}
+.progress-star{width:44px;height:44px;display:grid;place-items:center;position:relative;border:1px solid #e8dfc9;border-radius:50%;background:#fbf8ee;color:#bc9345;font-size:12px}
+.progress-star svg{position:absolute;top:7px;left:8px;color:#547e82}
+.progress-notice{margin:14px 0 0;padding:10px 12px;border:1px solid #ecd7d2;border-radius:8px;background:#fff7f4;color:#a55f57;font-size:10px}
+.progress-control-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:18px 0 12px;padding:8px 9px;border:1px solid #e9e5db;border-radius:10px;background:#fffefa}
+.progress-periods{display:flex;gap:3px;flex-wrap:wrap;padding:3px;border:1px solid #efede6;border-radius:8px;background:#faf9f5}
+.progress-periods button{min-width:50px;padding:8px 11px;border:0;border-radius:6px;background:transparent;color:#89918b;font-family:inherit;font-size:9px;font-weight:600;cursor:pointer}
+.progress-periods button.selected{background:#e8f1ee;color:#386b69;box-shadow:0 1px 3px #18394c12}
+.progress-end-date{display:flex;align-items:center;gap:6px;color:#7e8d86;font-size:9px}
+.progress-end-date svg{color:#638e83}
+.progress-end-date input{max-width:134px;padding:7px;border:1px solid #e6e2d7;border-radius:7px;background:#fffefa;color:#4f676a;font-size:9px}
+.progress-tabs{display:flex;gap:4px;width:max-content;max-width:100%;margin:12px 0 0;padding:4px;border:1px solid #e9e5db;border-radius:9px;background:#faf9f5}
+.progress-tabs button{padding:8px 13px;border:0;border-radius:7px;background:transparent;color:#89918b;font-family:inherit;font-size:10px;font-weight:500;cursor:pointer}
+.progress-tabs button.selected{background:#e8f1ee;color:#386b69;box-shadow:0 1px 3px #18394c12}
+.progress-period-caption{margin:9px 1px 13px;color:#a09e94;font-size:8px;text-transform:capitalize}
+.progress-section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0 10px}
+.progress-section-heading h2{margin:5px 0 0;color:#244653;font:500 20px Georgia,serif}
+.progress-section-heading h3{margin:5px 0 0;color:#244653;font:500 16px Georgia,serif}
+.progress-section-heading.compact{margin:0 0 8px}
+.progress-kicker{color:#a48b56;font-size:8px;font-weight:700;letter-spacing:1.15px}
+.progress-section-icon{width:34px;height:34px;display:grid;place-items:center;flex:none;border:1px solid #e4e9df;border-radius:10px;background:#f3f7f1;color:#64938b}
+.progress-overview-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.progress-metric{display:flex;align-items:flex-start;gap:9px;min-width:0;padding:12px 11px;border:1px solid #e9e5dc;border-radius:10px;background:#fffefa;box-shadow:0 3px 11px #18394c05}
+.progress-metric-icon{width:29px;height:29px;display:grid;place-items:center;flex:none;border-radius:8px}
+.progress-metric.gold .progress-metric-icon{background:#f8f2e5;color:#b38e49}
+.progress-metric.teal .progress-metric-icon{background:#edf5f2;color:#579087}
+.progress-metric.blue .progress-metric-icon{background:#edf2f6;color:#64879a}
+.progress-metric>div{display:grid;gap:4px;min-width:0}
+.progress-metric>div>span{color:#8b928c;font-size:8px;line-height:1.35}
+.progress-metric strong{overflow-wrap:anywhere;color:#315660;font:500 17px/1.15 Georgia,serif}
+.progress-metric small{color:#9a9c95;font-size:7px;line-height:1.4}
+.progress-comparison-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
+.progress-comparison-card{margin-top:9px;padding:13px 15px;border:1px solid #e9e5dc;border-radius:10px;background:#fffefa}
+.progress-comparison-grid .progress-comparison-card{margin-top:0}
+.progress-comparison-card h3{margin:5px 0 0;color:#34535c;font:500 13px Georgia,serif}
+.progress-comparison-card>p{margin:12px 0 2px;color:#9a9c95;font-size:9px}
+.progress-comparison-values{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;margin-top:10px}
+.progress-comparison-values>span{display:grid;gap:3px;min-width:0}
+.progress-comparison-values>span:first-child,.progress-comparison-values>span:last-child{text-align:center}
+.progress-comparison-values small{color:#9a9c95;font-size:7px}
+.progress-comparison-values b{color:#3c6268;font:500 13px Georgia,serif}
+.progress-comparison-values>span:nth-child(2){justify-items:center;padding:0 8px;border-left:1px solid #eeeae1;border-right:1px solid #eeeae1}
+.progress-comparison-values>span:nth-child(2).up{color:#4b907d}
+.progress-comparison-values>span:nth-child(2).down{color:#a5795e}
+.progress-comparison-values>span:nth-child(2).flat{color:#9a9c95}
+.progress-summary-charts{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
+.progress-chart-card{min-width:0;margin:9px 0;padding:13px 14px;border:1px solid #e9e5dc;border-radius:10px;background:#fffefa}
+.progress-summary-charts .progress-chart-card{margin:0}
+.progress-chart-card.bare{margin:0;border:0;padding:11px 0 0;box-shadow:none}
+.progress-chart-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.progress-chart-heading h3{margin:0;color:#2d4b55;font:500 14px Georgia,serif}
+.progress-chart-heading span{color:#999a92;font-size:8px}
+.progress-chart-heading>div>span{display:block;margin-top:3px}
+.progress-chart-count{flex:none;padding:5px 7px;border-radius:12px;background:#f5f4ee;color:#8c938b!important;font-size:7px!important}
+.progress-chart-body{width:100%;height:230px;margin-top:8px}
+.progress-chart-body .recharts-wrapper{font-family:inherit}
+.progress-scale-note{margin-top:2px;color:#aaa99f;font-size:7px;text-align:right}
+.progress-data-note{margin:10px 2px;color:#959890;font-size:8px;line-height:1.5}
+.progress-body-summary{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:9px}
+.progress-body-summary .progress-metric{min-height:77px;align-items:center}
+.progress-chart-panel,.progress-last-measures{margin-top:10px;padding:14px;border:1px solid #e9e5dc;border-radius:11px;background:#fffefa}
+.progress-chart-panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.progress-chart-panel-head h3{margin:5px 0 0;color:#2d4b55;font:500 16px Georgia,serif}
+.progress-measure-select{display:grid;gap:4px;color:#8f948c;font-size:8px}
+.progress-measure-select select{min-width:145px;padding:8px 9px;border:1px solid #e6e2d7;border-radius:7px;background:#fffefa;color:#526c6b;font:inherit;font-size:9px}
+.progress-measure-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.progress-measure-chip{display:grid;gap:4px;padding:9px 10px;border:1px solid #eeece4;border-radius:8px;background:#fbfaf7}
+.progress-measure-chip>span{color:#8e948c;font-size:8px}
+.progress-measure-chip>b{color:#3e6468;font:500 13px Georgia,serif}
+.progress-measure-chip>small{color:#999b94;font-size:7px;line-height:1.4}
+.progress-nutrient-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+.progress-nutrient-grid .progress-metric{padding:10px 8px;gap:6px}
+.progress-nutrient-grid .progress-metric-icon{width:25px;height:25px}
+.progress-nutrient-grid .progress-metric strong{font-size:14px}
+.progress-nutrient-grid .progress-metric>div>span{font-size:7px}
+.progress-period-comparison{margin:10px 0}
+.progress-nutrient-charts{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.progress-hydration-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:10px}
+.progress-hydration-grid .progress-metric{padding:11px 9px}
+.progress-hydration-grid .progress-metric strong{font-size:15px}
+.progress-daily-list{margin-top:12px;padding:13px 14px;border:1px solid #e9e5dc;border-radius:10px;background:#fffefa}
+.progress-daily-list h3{margin:0 0 7px;color:#2d4b55;font:500 14px Georgia,serif}
+.progress-daily-list article{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:8px 1px;border-top:1px solid #f0ede6}
+.progress-daily-list article>span{color:#667c78;font-size:9px;text-transform:capitalize}
+.progress-daily-list article>b{color:#365e63;font-size:10px}
+.progress-daily-list article>small{grid-column:1/-1;color:#9a9c95;font-size:8px}
+.progress-empty{min-height:92px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:18px;border:1px dashed #e6e2d7;border-radius:9px;background:#fbfaf7;color:#9a9d95;font-size:9px;text-align:center}
+.progress-empty svg{color:#b2934e}
+.progress-empty.compact{min-height:120px;border:0;background:transparent}
+.progress-footer{display:flex;justify-content:space-between;gap:10px;margin-top:19px;padding-top:12px;border-top:1px solid #ebe7de;color:#9c9b92;font-size:8px;letter-spacing:.65px}
+@media(max-width:850px){.progress-overview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.progress-nutrient-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.progress-hydration-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.progress-measure-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.progress-page{padding:27px 15px 18px}.progress-title-row h1{font-size:41px}.progress-control-bar{align-items:flex-start;flex-direction:column}.progress-periods{width:100%;justify-content:space-between}.progress-periods button{min-width:0;flex:1;padding:8px 5px}.progress-end-date{align-self:flex-end}.progress-tabs{width:100%;justify-content:space-between}.progress-tabs button{flex:1;padding:8px 5px;font-size:9px}.progress-overview-grid{gap:6px}.progress-overview-grid .progress-metric{flex-direction:column;gap:5px;padding:9px}.progress-overview-grid .progress-metric>div{gap:3px}.progress-overview-grid .progress-metric strong{font-size:15px}.progress-overview-grid .progress-metric small{font-size:7px}.progress-comparison-grid,.progress-summary-charts,.progress-nutrient-charts{grid-template-columns:1fr}.progress-comparison-values{gap:5px}.progress-comparison-values>span:nth-child(2){padding:0 5px}.progress-comparison-values b{font-size:11px}.progress-body-summary{grid-template-columns:1fr}.progress-body-summary .progress-metric{min-height:65px;flex-direction:row}.progress-chart-panel,.progress-last-measures{padding:11px}.progress-chart-panel-head{align-items:flex-start;flex-direction:column}.progress-measure-select{width:100%}.progress-measure-select select{width:100%}.progress-measure-grid{gap:5px}.progress-measure-chip{padding:8px}.progress-nutrient-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.progress-nutrient-grid .progress-metric{padding:9px}.progress-hydration-grid{gap:6px}.progress-hydration-grid .progress-metric{min-height:77px;flex-direction:column;gap:5px;padding:9px}.progress-chart-body{height:215px}.progress-footer{flex-direction:column}}

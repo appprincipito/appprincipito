@@ -1,0 +1,28 @@
+{
+  "name": "el-principito-fitness",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "android:sync": "npm run build && cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^9.2.1",
+    "@vitejs/plugin-react": "latest",
+    "lucide-react": "^0.468.0",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-is": "^19.3.1",
+    "recharts": "^3.11.3",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "typescript": "~5.7.2"
+  }
+}
